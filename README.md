@@ -1,0 +1,52 @@
+# Antariksh Lab
+
+A student-focused space science learning lab. The repository contains four small, self-contained projects built with HTML, CSS, and vanilla JavaScript.
+
+**Live site:** Add the GitHub Pages URL after Pages is enabled.
+
+## Projects
+
+| Project | What it does | Entry point |
+|---|---|---|
+| KakshaKosh | Source-grounded Orbits and Satellites study kit, source bibliography, original notes, and notebook workflow checklist | [KakshaKosh/](KakshaKosh/) |
+| KakshaBoard | Topic tracker, exam countdown, eight flashcards, and six-question quiz | [KakshaBoard/](KakshaBoard/) |
+| GrahaLok | Responsive canvas solar-system model with planet facts and motion controls | [GrahaLok/](GrahaLok/) |
+| UdaanPick | Weighted comparison helper for PSLV, GSLV Mk II, LVM3, and SSLV | [UdaanPick/](UdaanPick/) |
+
+## Run locally
+
+The pages have no package dependencies or build step. Open index.html in a modern browser, or serve the project root over HTTP:
+
+    python -m http.server 8000
+
+Then visit http://localhost:8000.
+
+## Quality checks
+
+With Node.js installed, run:
+
+    node scripts/check-project.mjs
+
+The check validates project entry points, feature hooks, and JavaScript syntax. Browser interaction smoke checks should also be performed after UI changes.
+
+## GitHub Pages
+
+The workflow in .github/workflows/pages.yml publishes the repository root when changes are pushed to main. In GitHub, open Settings → Pages and select GitHub Actions as the source. After the workflow succeeds, add the displayed Pages URL above.
+
+## Project notes and limitations
+
+- KakshaBoard saves progress in the browser's local storage on that device.
+- GrahaLok scales orbit radii for display; its animation is illustrative and is not a physical ephemeris.
+- UdaanPick scores are invented sample values for classroom comparison, not official payload, price, reliability, or flexibility data.
+- KakshaKosh includes source links and a study kit. Notebook Studio features and share-link permissions are account-specific and must be checked in the selected notebook product.
+
+## Sources
+
+See [KakshaKosh/](KakshaKosh/) for the study kit and [KakshaKosh/NOTEBOOK.md](KakshaKosh/NOTEBOOK.md) for the eight-source bibliography and [KakshaKosh/class-notes.md](KakshaKosh/class-notes.md) for original revision notes.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Please keep factual claims sourced and label illustrative data clearly.
+
+
+
