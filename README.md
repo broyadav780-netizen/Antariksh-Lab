@@ -2,7 +2,7 @@
 
 A student-focused space science learning lab. The repository contains four small, self-contained projects built with HTML, CSS, and vanilla JavaScript.
 
-**Live site:** Add the GitHub Pages URL after Pages is enabled.
+**Live site:** https://broyadav780-netizen.github.io/Antariksh-Lab/
 
 ## Projects
 
@@ -47,6 +47,7 @@ See [KakshaKosh/](KakshaKosh/) for the study kit and [KakshaKosh/NOTEBOOK.md](Ka
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Please keep factual claims sourced and label illustrative data clearly.
+
 
 
 
