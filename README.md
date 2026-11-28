@@ -31,7 +31,7 @@ The check validates project entry points, feature hooks, and JavaScript syntax. 
 
 ## GitHub Pages
 
-The workflow in .github/workflows/pages.yml publishes the repository root when changes are pushed to main. In GitHub, open Settings → Pages and select GitHub Actions as the source. After the workflow succeeds, add the displayed Pages URL above.
+GitHub Pages is configured to publish the repository root from main using GitHub Actions. The live URL is listed above.
 
 ## Project notes and limitations
 
@@ -47,7 +47,3 @@ See [KakshaKosh/](KakshaKosh/) for the study kit and [KakshaKosh/NOTEBOOK.md](Ka
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Please keep factual claims sourced and label illustrative data clearly.
-
-
-
-
