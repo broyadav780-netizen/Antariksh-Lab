@@ -1,0 +1,7 @@
+PROMPTS USED — Antariksh Lab
+1. KakshaBoard: build a mobile-first dark-space revision dashboard with six topic checks, a progress bar, date countdown, eight flip cards, six-question scored quiz with explanations, reset, and local persistence.
+2. GrahaLok: build a responsive canvas solar-system model with eight planets, speed/zoom, pause/play, selectable planet facts, orbit toggle, and reset. Clearly state scale limitations.
+3. UdaanPick: compare PSLV, GSLV Mk II, LVM3 and SSLV using labelled illustrative factor scores, live importance weights and rankings, three presets, explanation of winner, and reset.
+4. KakshaKosh: prepare an eight-source, source-grounded “Orbits and Satellites” notebook pack, with original study notes, tutor prompt, two answer checks, and honest Studio status checklist.
+
+Repair notes: Replaced the ZIP's incomplete dashboard quiz/cards, text-only planet selection, and missing decision explanation. All launch vehicle scores remain sample assumptions.
