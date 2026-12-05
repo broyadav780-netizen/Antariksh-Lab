@@ -29,6 +29,8 @@ With Node.js installed, run:
 
 The check validates project entry points, feature hooks, and JavaScript syntax. Browser interaction smoke checks should also be performed after UI changes.
 
+The current scripted interaction checks exercised KakshaBoard progress/quiz flows, UdaanPick ranking/presets, and GrahaLok selection/controls. KakshaKosh is a source-linked study kit rather than a connected notebook service; source uploads, cited chat, and notebook features require testing in the user's notebook account. Its cited NCERT PDF could not be fetched by the available source checker during this audit, so that source link still needs manual availability review.
+
 ## GitHub Pages
 
 GitHub Pages is configured to publish the repository root from main using GitHub Actions. The live URL is listed above.
