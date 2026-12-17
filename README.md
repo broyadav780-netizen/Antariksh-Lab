@@ -9,7 +9,7 @@ A student-focused space science learning lab. The repository contains four small
 | Project | What it does | Entry point |
 |---|---|---|
 | KakshaKosh | Source-grounded Orbits and Satellites study kit, source bibliography, original notes, and notebook workflow checklist | [KakshaKosh/](KakshaKosh/) |
-| KakshaBoard | Topic tracker, exam countdown, eight flashcards, and six-question quiz | [KakshaBoard/](KakshaBoard/) |
+| KakshaBoard | Topic tracker, timezone-safe exam countdown, eight flashcards, and a six-question quiz with saved best score and attempt count | [KakshaBoard/](KakshaBoard/) |
 | GrahaLok | Responsive canvas solar-system model with planet facts and motion controls | [GrahaLok/](GrahaLok/) |
 | UdaanPick | Weighted comparison helper for PSLV, GSLV Mk II, LVM3, and SSLV | [UdaanPick/](UdaanPick/) |
 
@@ -40,6 +40,7 @@ GitHub Pages is configured to publish the repository root from main using GitHub
 ## Project notes and limitations
 
 - KakshaBoard saves progress in the browser's local storage on that device.
+- KakshaBoard persists checked topics, exam date, current flashcard, quiz best score, and completed attempts; clearing site storage removes them.
 - GrahaLok scales orbit radii for display; its animation is illustrative and is not a physical ephemeris.
 - UdaanPick scores are invented sample values for classroom comparison, not official payload, price, reliability, or flexibility data.
 - KakshaKosh includes source links and a study kit. Notebook Studio features and share-link permissions are account-specific and must be checked in the selected notebook product.
