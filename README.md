@@ -2,7 +2,7 @@
 
 A student-focused space science learning lab. The repository contains four small, self-contained projects built with HTML, CSS, and vanilla JavaScript.
 
-**Live site:** https://broyadav780-netizen.github.io/Antariksh-Lab/
+**Try on a phone or laptop:** [Open the live Antariksh Lab](https://broyadav780-netizen.github.io/Antariksh-Lab/)
 
 ## Projects
 
@@ -27,7 +27,9 @@ With Node.js installed, run:
 
     node scripts/check-project.mjs
 
-The check validates project entry points, feature hooks, and JavaScript syntax. Browser interaction smoke checks should also be performed after UI changes.
+The check validates every local HTML asset link, parses inline JavaScript, and checks every project page. Browser interaction smoke checks should also be performed after UI changes.
+
+GitHub Actions runs this project check on pushes and pull requests.
 
 The current scripted interaction checks exercised KakshaBoard progress/quiz flows, UdaanPick ranking/presets, and GrahaLok selection/controls. KakshaKosh is a source-linked study kit rather than a connected notebook service; source uploads, cited chat, and notebook features require testing in the user's notebook account. Its cited NCERT PDF could not be fetched by the available source checker during this audit, so that source link still needs manual availability review.
 
